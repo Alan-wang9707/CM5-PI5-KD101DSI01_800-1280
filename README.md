@@ -13,7 +13,7 @@ We provide industrial tft lcd and touch panel, and made a convert board to conne
 · Pull the latest Raspberry Pi source code in a virtual machine. \
 <img width="627" height="79" alt="image" src="https://github.com/user-attachments/assets/8dab5eae-6d12-4cfa-a586-497193d5bb1f" /> \
 · And git clone our driver and device tree and place them in the corresponding directory \
-<img width="830" height="63" alt="image" src="https://github.com/user-attachments/assets/2e8c675f-1dac-467d-b9c0-e045e62a48eb" />
+<img width="847" height="60" alt="image" src="https://github.com/user-attachments/assets/c0df9b5b-b67b-4c79-a509-9fb28009a12c" />
 # Step 3：
 · Compile the kernel and device tree according to the official procedure to generate the corresponding .KO and .dtbo files.\
 详情请见：https://www.raspberrypi.com/documentation/computers/linux_kernel.html#kernel
@@ -25,8 +25,7 @@ We provide industrial tft lcd and touch panel, and made a convert board to conne
 · sudo depmod -a
 #  Step 6：
 · Simply modify your config.txt file and add the corresponding dtoverlay.\
-<img width="430" height="37" alt="image" src="https://github.com/user-attachments/assets/b3614f7d-3b32-4d8c-ab12-3a92414466ce" />
-
+<img width="499" height="68" alt="image" src="https://github.com/user-attachments/assets/48b9dba5-fdd1-4687-9ec4-829f50bf7c8f" />
 # Note:
 Kadi Display is a solutions-oriented display provider. We offer in-house production and design of LCD and touch panels, along with Raspberry Pi-ready display drivers, enabling developers and customers to quickly deploy and implement their applications.
 # Contact：sales@sz-kadi.com|Whatsapp：+86-13662585086
